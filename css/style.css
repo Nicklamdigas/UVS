@@ -13,6 +13,27 @@
     max-width: 600px;
 }
 
+.spinner-md {
+    width: 3rem;
+    height: 3rem;
+}
+
+.section-gap {
+    margin: 6rem 0;
+}
+
+.footer-offset {
+    margin-top: 6rem;
+}
+
+.textarea-uvs {
+    height: 100px;
+}
+
+.map-embed {
+    object-fit: cover;
+}
+
 .feature-min-height {
     min-height: 400px;
 }

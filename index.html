@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Universal Versatile Society - Empowering Communities for Sustainable Development</title>
+    <title>Universal Versatile Society - Sustainable Development</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="sustainable development, NGO, UN ECOSOC, mental health, women empowerment, climate change, rural development" name="keywords">
     <meta content="UVS is an internationally recognized organization with consultative status at UN ECOSOC and accreditation from UNEP and UNCCD. We work globally to promote sustainable development through education, empowerment, and environmental initiatives." name="description">
@@ -14,7 +14,7 @@
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Roboto:wght@500;700;900&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Roboto:wght@500;700;900&display=swap" rel="stylesheet">
 
     <!-- Icon Font Stylesheet -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
@@ -35,8 +35,8 @@
 <body>
     <!-- Spinner Start -->
     <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
-            <span class="sr-only">Loading...</span>
+        <div class="spinner-border text-primary spinner-md" role="status">
+            <span class="visually-hidden">Loading...</span>
         </div>
     </div>
     <!-- Spinner End -->
@@ -61,10 +61,10 @@
                     <small>+91 7350234754</small>
                 </div>
                 <div class="h-100 d-inline-flex align-items-center mx-n2">
-                    <a class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href=""><i class="fab fa-facebook-f"></i></a>
-                    <a class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href=""><i class="fab fa-twitter"></i></a>
-                    <a class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href=""><i class="fab fa-linkedin-in"></i></a>
-                    <a class="btn btn-square btn-link rounded-0" href=""><i class="fab fa-instagram"></i></a>
+                    <a class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href="#" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href="#" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary" href="#" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn btn-square btn-link rounded-0" href="#" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
                 </div>
             </div>
         </div>
@@ -77,8 +77,9 @@
         <a href="index.html" class="navbar-brand d-flex align-items-center border-end px-4 px-lg-5">
             <h2 class="m-0 text-primary">Universal Versatile Society</h2>
         </a>
-        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-label="Toggle navigation" title="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Toggle navigation</span>
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto p-4 p-lg-0">
@@ -90,6 +91,7 @@
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
                     <div class="dropdown-menu bg-light m-0">
                         <a href="feature.html" class="dropdown-item">Our Impact</a>
+                        <a href="gallery.html" class="dropdown-item">Gallery</a>
                         <a href="quote.html" class="dropdown-item">Get Involved</a>
                         <a href="team.html" class="dropdown-item">Our Team</a>
                         <a href="testimonial.html" class="dropdown-item">Testimonial</a>
@@ -208,9 +210,9 @@
     <div class="container-fluid bg-light overflow-hidden my-5 px-lg-0">
         <div class="container about px-lg-0">
             <div class="row g-0 mx-lg-0">
-                <div class="col-lg-6 ps-lg-0 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
+                <div class="col-lg-6 ps-lg-0 wow fadeIn feature-min-height" data-wow-delay="0.1s">
                     <div class="position-relative h-100">
-                        <img class="position-absolute img-fluid w-100 h-100" src="img/about.jpg" style="object-fit: cover;" alt="">
+                        <img class="position-absolute img-fluid w-100 h-100 img-cover" src="img/about.jpg" alt="">
                     </div>
                 </div>
                 <div class="col-lg-6 about-text py-5 wow fadeIn" data-wow-delay="0.5s">
@@ -233,7 +235,7 @@
     <!-- Service Start -->
     <div class="container-xxl py-5">
         <div class="container">
-            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+            <div class="text-center mx-auto mb-5 wow fadeInUp section-intro" data-wow-delay="0.1s">
                 <h6 class="text-primary">Our Programs</h6>
                 <h1 class="mb-4">Comprehensive Areas of Work for Sustainable Development</h1>
             </div>
@@ -310,7 +312,7 @@
                             <div class="service-icon">
                                 <i class="fa fa-graduation-cap fa-3x"></i>
                             </div>
-                            <h4 class="mb-3">Education & Literacy</h4>
+                            <h4 class="mb-3">Education &amp; Literacy</h4>
                             <p>Enhancing access to quality education and promoting literacy programs in underserved communities worldwide.</p>
                             <a class="small fw-medium" href="service.html">Learn More<i class="fa fa-arrow-right ms-2"></i></a>
                         </div>
@@ -329,7 +331,7 @@
                 <div class="col-lg-6 feature-text py-5 wow fadeIn" data-wow-delay="0.1s">
                     <div class="p-lg-5 ps-lg-0">
                         <h6 class="text-primary">Why Choose Us!</h6>
-                        <h1 class="mb-4">Internationally Recognized Impact & Global Partnerships</h1>
+                        <h1 class="mb-4">Internationally Recognized Impact &amp; Global Partnerships</h1>
                         <p class="mb-4 pb-2">Universal Versatile Society brings UN recognition, global accreditation, and proven expertise in sustainable development. Our comprehensive approach addresses multiple SDGs through integrated community-focused programs and international partnerships.</p>
                         <div class="row g-4">
                             <div class="col-6">
@@ -379,9 +381,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 pe-lg-0 wow fadeIn" data-wow-delay="0.5s" style="min-height: 400px;">
+                <div class="col-lg-6 pe-lg-0 wow fadeIn feature-min-height" data-wow-delay="0.5s">
                     <div class="position-relative h-100">
-                        <img class="position-absolute img-fluid w-100 h-100" src="img/feature.jpg" style="object-fit: cover;" alt="">
+                        <img class="position-absolute img-fluid w-100 h-100 img-cover" src="img/feature.jpg" alt="">
                     </div>
                 </div>
             </div>
@@ -393,7 +395,7 @@
     <!-- Projects Start -->
     <div class="container-xxl py-5">
         <div class="container">
-            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+            <div class="text-center mx-auto mb-5 wow fadeInUp section-intro" data-wow-delay="0.1s">
                 <h6 class="text-primary">Our Projects</h6>
                 <h1 class="mb-4">Global Contributions and Community Development Projects</h1>
             </div>
@@ -410,10 +412,10 @@
             <div class="row g-4 portfolio-container wow fadeInUp" data-wow-delay="0.5s">
                 <div class="col-lg-4 col-md-6 portfolio-item first">
                     <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/img-600x400-6.jpg" alt="">
+                        <img class="img-fluid" src="img/img-600x400-6.jpg" alt="Solar panel installation project">
                         <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-6.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href=""><i class="fa fa-link"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-6.jpg" data-lightbox="portfolio" aria-label="Open solar panel installation image"><i class="fa fa-eye" aria-hidden="true"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="project.html" aria-label="Learn more about the solar panel installation project"><i class="fa fa-link" aria-hidden="true"></i></a>
                         </div>
                     </div>
                     <div class="pt-3">
@@ -424,10 +426,10 @@
                 </div>
                 <div class="col-lg-4 col-md-6 portfolio-item second">
                     <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/img-600x400-5.jpg" alt="">
+                        <img class="img-fluid" src="img/img-600x400-5.jpg" alt="Sustainable farming research project">
                         <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-5.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href=""><i class="fa fa-link"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-5.jpg" data-lightbox="portfolio" aria-label="Open sustainable farming research image"><i class="fa fa-eye" aria-hidden="true"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="project.html" aria-label="Learn more about the sustainable farming research project"><i class="fa fa-link" aria-hidden="true"></i></a>
                         </div>
                     </div>
                     <div class="pt-3">
@@ -438,10 +440,10 @@
                 </div>
                 <div class="col-lg-4 col-md-6 portfolio-item third">
                     <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/img-600x400-4.jpg" alt="">
+                        <img class="img-fluid" src="img/img-600x400-4.jpg" alt="International conference participation project">
                         <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-4.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href=""><i class="fa fa-link"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-4.jpg" data-lightbox="portfolio" aria-label="Open international conference participation image"><i class="fa fa-eye" aria-hidden="true"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="project.html" aria-label="Learn more about international conference participation"><i class="fa fa-link" aria-hidden="true"></i></a>
                         </div>
                     </div>
                     <div class="pt-3">
@@ -452,10 +454,10 @@
                 </div>
                 <div class="col-lg-4 col-md-6 portfolio-item first">
                     <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/img-600x400-3.jpg" alt="">
+                        <img class="img-fluid" src="img/img-600x400-3.jpg" alt="Community development workshops project">
                         <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-3.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href=""><i class="fa fa-link"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-3.jpg" data-lightbox="portfolio" aria-label="Open community development workshops image"><i class="fa fa-eye" aria-hidden="true"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="project.html" aria-label="Learn more about community development workshops"><i class="fa fa-link" aria-hidden="true"></i></a>
                         </div>
                     </div>
                     <div class="pt-3">
@@ -466,10 +468,10 @@
                 </div>
                 <div class="col-lg-4 col-md-6 portfolio-item second">
                     <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/img-600x400-2.jpg" alt="">
+                        <img class="img-fluid" src="img/img-600x400-2.jpg" alt="Climate change awareness campaigns project">
                         <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-2.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href=""><i class="fa fa-link"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-2.jpg" data-lightbox="portfolio" aria-label="Open climate change awareness image"><i class="fa fa-eye" aria-hidden="true"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="project.html" aria-label="Learn more about climate change awareness campaigns"><i class="fa fa-link" aria-hidden="true"></i></a>
                         </div>
                     </div>
                     <div class="pt-3">
@@ -480,10 +482,10 @@
                 </div>
                 <div class="col-lg-4 col-md-6 portfolio-item third">
                     <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/img-600x400-1.jpg" alt="">
+                        <img class="img-fluid" src="img/img-600x400-1.jpg" alt="Global partnership development project">
                         <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-1.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href=""><i class="fa fa-link"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="img/img-600x400-1.jpg" data-lightbox="portfolio" aria-label="Open global partnership development image"><i class="fa fa-eye" aria-hidden="true"></i></a>
+                            <a class="btn btn-lg-square btn-outline-light rounded-circle mx-1" href="project.html" aria-label="Learn more about global partnership development"><i class="fa fa-link" aria-hidden="true"></i></a>
                         </div>
                     </div>
                     <div class="pt-3">
@@ -502,9 +504,9 @@
     <div class="container-fluid bg-light overflow-hidden my-5 px-lg-0">
         <div class="container quote px-lg-0">
             <div class="row g-0 mx-lg-0">
-                <div class="col-lg-6 ps-lg-0 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
+                <div class="col-lg-6 ps-lg-0 wow fadeIn feature-min-height" data-wow-delay="0.1s">
                     <div class="position-relative h-100">
-                        <img class="position-absolute img-fluid w-100 h-100" src="img/quote.jpg" style="object-fit: cover;" alt="">
+                        <img class="position-absolute img-fluid w-100 h-100 img-cover" src="img/quote.jpg" alt="">
                     </div>
                 </div>
                 <div class="col-lg-6 quote-text py-5 wow fadeIn" data-wow-delay="0.5s">
@@ -512,30 +514,35 @@
                         <h6 class="text-primary">Get Involved</h6>
                         <h1 class="mb-4">Join Our Mission</h1>
                         <p class="mb-4 pb-2">Universal Versatile Society invites individuals, organizations, and communities to partner with us in achieving sustainable development goals. Whether through volunteering, partnerships, or support, your involvement can make a meaningful difference in communities worldwide.</p>
-                        <form>
+                        <form action="#" method="post">
                             <div class="row g-3">
                                 <div class="col-12 col-sm-6">
-                                    <input type="text" class="form-control border-0" placeholder="Your Name" style="height: 55px;">
+                                    <label class="form-label visually-hidden" for="home-involve-name">Full name</label>
+                                    <input type="text" class="form-control form-control-uvs" id="home-involve-name" name="name" placeholder="Full Name">
                                 </div>
                                 <div class="col-12 col-sm-6">
-                                    <input type="email" class="form-control border-0" placeholder="Your Email" style="height: 55px;">
+                                    <label class="form-label visually-hidden" for="home-involve-email">Email address</label>
+                                    <input type="email" class="form-control form-control-uvs" id="home-involve-email" name="email" placeholder="Email Address">
                                 </div>
                                 <div class="col-12 col-sm-6">
-                                    <input type="text" class="form-control border-0" placeholder="Your Mobile" style="height: 55px;">
+                                    <label class="form-label visually-hidden" for="home-involve-phone">Phone number</label>
+                                    <input type="tel" class="form-control form-control-uvs" id="home-involve-phone" name="phone" placeholder="Phone Number">
                                 </div>
                                 <div class="col-12 col-sm-6">
-                                    <select class="form-select border-0" style="height: 55px;">
-                                        <option selected>Select Area of Interest</option>
-                                        <option value="1">Mental Health Program</option>
-                                        <option value="2">Women Empowerment</option>
-                                        <option value="3">Youth Empowerment</option>
-                                        <option value="4">Climate Change Awareness</option>
-                                        <option value="5">Education & Literacy</option>
-                                        <option value="6">Volunteer Opportunities</option>
+                                    <label class="form-label visually-hidden" for="home-involve-focus">Area of interest</label>
+                                    <select class="form-select form-control-uvs" id="home-involve-focus" name="focus">
+                                        <option value="" selected>Select Area of Interest</option>
+                                        <option value="mental-health">Mental Health Program</option>
+                                        <option value="women-empowerment">Women Empowerment</option>
+                                        <option value="youth-empowerment">Youth Empowerment</option>
+                                        <option value="climate-awareness">Climate Change Awareness</option>
+                                        <option value="education">Education &amp; Literacy</option>
+                                        <option value="volunteer">Volunteer Opportunities</option>
                                     </select>
                                 </div>
                                 <div class="col-12">
-                                    <textarea class="form-control border-0" placeholder="Special Note"></textarea>
+                                    <label class="form-label visually-hidden" for="home-involve-message">Message</label>
+                                    <textarea class="form-control textarea-uvs" id="home-involve-message" name="message" rows="5" placeholder="Share how you want to partner with UVS"></textarea>
                                 </div>
                                 <div class="col-12">
                                     <button class="btn btn-primary rounded-pill py-3 px-5" type="submit">Submit</button>
@@ -549,21 +556,17 @@
     </div>
     <!-- Quote End -->
 
-
-    
-
-
     <!-- Testimonial Start -->
     <div class="container-xxl py-5">
         <div class="container">
-            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+            <div class="text-center mx-auto mb-5 wow fadeInUp section-intro" data-wow-delay="0.1s">
                 <h6 class="text-primary">Testimonials</h6>
                 <h1 class="mb-4">What Our Global Partners Say!</h1>
             </div>
             <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
                 <div class="testimonial-item text-center">
                     <div class="testimonial-img position-relative">
-                        <img class="img-fluid rounded-circle mx-auto mb-5" src="img/testimonial-1.jpg">
+                        <img class="img-fluid rounded-circle mx-auto mb-5" src="img/testimonial-1.jpg" alt="Portrait of Aleksandr Strekalov">
                         <div class="btn-square bg-primary rounded-circle">
                             <i class="fa fa-quote-left text-white"></i>
                         </div>
@@ -576,7 +579,7 @@
                 </div>
                 <div class="testimonial-item text-center">
                     <div class="testimonial-img position-relative">
-                        <img class="img-fluid rounded-circle mx-auto mb-5" src="img/testimonial-2.jpg">
+                        <img class="img-fluid rounded-circle mx-auto mb-5" src="img/testimonial-2.jpg" alt="Portrait of Irene Zielinski">
                         <div class="btn-square bg-primary rounded-circle">
                             <i class="fa fa-quote-left text-white"></i>
                         </div>
@@ -589,7 +592,7 @@
                 </div>
                 <div class="testimonial-item text-center">
                     <div class="testimonial-img position-relative">
-                        <img class="img-fluid rounded-circle mx-auto mb-5" src="img/testimonial-3.jpg">
+                        <img class="img-fluid rounded-circle mx-auto mb-5" src="img/testimonial-3.jpg" alt="Portrait of Anna Dzieduch">
                         <div class="btn-square bg-primary rounded-circle">
                             <i class="fa fa-quote-left text-white"></i>
                         </div>
@@ -602,7 +605,7 @@
                 </div>
                 <div class="testimonial-item text-center">
                     <div class="testimonial-img position-relative">
-                        <img class="img-fluid rounded-circle mx-auto mb-5" src="img/testimonial-1.jpg">
+                        <img class="img-fluid rounded-circle mx-auto mb-5" src="img/testimonial-1.jpg" alt="Portrait of Ruth Ryon">
                         <div class="btn-square bg-primary rounded-circle">
                             <i class="fa fa-quote-left text-white"></i>
                         </div>
@@ -629,10 +632,10 @@
                     <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 7350234754</p>
                     <p class="mb-2"><i class="fa fa-envelope me-3"></i>uvsoindia@gmail.com</p>
                     <div class="d-flex pt-2">
-                        <a class="btn btn-square btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-square btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-square btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
-                        <a class="btn btn-square btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                        <a class="btn btn-square btn-outline-light btn-social" href="#" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-outline-light btn-social" href="#" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-outline-light btn-social" href="#" aria-label="YouTube" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-outline-light btn-social" href="#" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
@@ -669,7 +672,7 @@
                 <div class="col-lg-3 col-md-6">
                     <h5 class="text-white mb-4">Newsletter</h5>
                     <p>Stay updated with our latest projects, initiatives, and global impact stories.</p>
-                    <div class="position-relative mx-auto" style="max-width: 400px;">
+                    <div class="position-relative mx-auto newsletter-wrapper">
                         <input class="form-control border-0 w-100 py-3 ps-4 pe-5" type="text" placeholder="Your email">
                         <button type="button" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">SignUp</button>
                     </div>
@@ -684,8 +687,8 @@
                     </div>
                     <div class="col-md-6 text-center text-md-end">
                         <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
-                        Designed By <a href="https://htmlcodex.com">HTML Codex</a>
-                        <br>Distributed By: <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+                        Designed By <a href="https://htmlcodex.com" target="_blank" rel="noopener noreferrer">HTML Codex</a>
+                        <br>Distributed By: <a href="https://themewagon.com" target="_blank" rel="noopener noreferrer">ThemeWagon</a>
                     </div>
                 </div>
             </div>
@@ -695,7 +698,7 @@
 
 
     <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top" aria-label="Back to top" title="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
 
 
     <!-- JavaScript Libraries -->
